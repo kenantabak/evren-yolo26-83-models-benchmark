@@ -240,6 +240,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/elektronik-devre-elemani-ve-kart-kusuru-tespiti"
   },
   {
+    "name": "Elektronik Devre Elemanı ve Kart Kusuru Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 97.14,
+    "mAP50_95": 74.54,
+    "F1": 96.2,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/elektronik-devre-elemani-ve-kart-kusuru-tespiti-2"
+  },
+  {
     "name": "Havadan Renkli Küre Hedef",
     "architecture": "yolo26s",
     "mAP50": 97.0,
@@ -376,6 +384,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/gazli-icecek-sisesi-marka-tespiti"
   },
   {
+    "name": "Şantiye Baret ve Baş Koruma Ekipmanı Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 95.57,
+    "mAP50_95": 64.53,
+    "F1": 92.48,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/santiye-baret-ve-bas-koruma-ekipmani-tespiti-2"
+  },
+  {
     "name": "Karayolu Trafik İşaretleri, Hız Sınırı ve Sinyalizasyon Tespiti (23 Sınıf)",
     "architecture": "yolo26s",
     "mAP50": 95.53,
@@ -498,6 +514,14 @@
   {
     "name": "Kamusal Alan Yüz ve Maske Kullanımı Tespiti",
     "architecture": "yolo26s",
+    "mAP50": 93.52,
+    "mAP50_95": 70.2,
+    "F1": 91.56,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti-2"
+  },
+  {
+    "name": "Kamusal Alan Yüz ve Maske Kullanımı Tespiti",
+    "architecture": "yolo26s",
     "mAP50": 93.49,
     "mAP50_95": 70.5,
     "F1": 91.51,
@@ -590,6 +614,14 @@
     "mAP50_95": 0.0,
     "F1": 87.2,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/baz-istasyonu-kulesi-muayene"
+  },
+  {
+    "name": "Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 91.97,
+    "mAP50_95": 81.15,
+    "F1": 86.09,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-2"
   },
   {
     "name": "Pirinç ve Tahıl Zararlıları",
@@ -936,6 +968,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/cok-sinifli-cilt-lezyonu-tespiti"
   },
   {
+    "name": "Depo ve Lojistik Alanı Forklift ve Yaya Güvenliği Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 84.35,
+    "mAP50_95": 60.96,
+    "F1": 84.08,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-lojistik-alani-forklift-ve-yaya-guvenligi-tespiti-2"
+  },
+  {
     "name": "Çok Sınıflı Trafik Levhası Tanıma — D-FINE-M (49 Sınıf)",
     "architecture": "dfine-m",
     "mAP50": 84.32,
@@ -1080,6 +1120,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kentsel-trafik-yaya-ve-coklu-arac-tespiti"
   },
   {
+    "name": "İnşaat İskelesi, Merdiven ve Yüksekte Çalışma Baret Güvenliği Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 81.25,
+    "mAP50_95": 61.85,
+    "F1": 68.06,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/insaat-iskelesi-merdiven-ve-yuksekte-calisma-baret-guvenligi-tespiti-4"
+  },
+  {
     "name": "Cilt Lezyonu Tespiti — RF-DETR-Base (DINOv2, 4 Sınıf)",
     "architecture": "rfdetr-base",
     "mAP50": 81.17,
@@ -1110,6 +1158,14 @@
     "mAP50_95": 36.13,
     "F1": 82.44,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/cam-bilye-tespiti"
+  },
+  {
+    "name": "Yaban Hayatı Koruma ve Büyük Kedi Türleri Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 79.99,
+    "mAP50_95": 59.9,
+    "F1": 75.22,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yaban-hayati-koruma-ve-buyuk-kedi-turleri-tespiti-2"
   },
   {
     "name": "Diş Röntgeni Çürük, Dolgu, Gömülü Diş ve İmplant Tespiti",
@@ -1304,6 +1360,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-saha-kask-ve-kkd-guvenlik-tespiti"
   },
   {
+    "name": "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 76.45,
+    "mAP50_95": 48.86,
+    "F1": 73.72,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-2"
+  },
+  {
     "name": "Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti",
     "architecture": "yolo26s",
     "mAP50": 75.81,
@@ -1334,6 +1398,14 @@
     "mAP50_95": 47.31,
     "F1": 70.62,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/bag-ve-uzum-salkimi-hasat-noktasi-tespiti"
+  },
+  {
+    "name": "Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 74.33,
+    "mAP50_95": 54.22,
+    "F1": 71.85,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-4"
   },
   {
     "name": "Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti (4 Sınıf)",
@@ -1426,6 +1498,14 @@
   {
     "name": "Liman ve Lojistik Yük Konteyneri Yönelim Tespiti",
     "architecture": "yolo26s",
+    "mAP50": 73.26,
+    "mAP50_95": 54.06,
+    "F1": 73.86,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/liman-ve-lojistik-yuk-konteyneri-yonelim-tespiti-4"
+  },
+  {
+    "name": "Liman ve Lojistik Yük Konteyneri Yönelim Tespiti",
+    "architecture": "yolo26s",
     "mAP50": 73.12,
     "mAP50_95": 54.23,
     "F1": 73.01,
@@ -1507,6 +1587,14 @@
     "name": "Mimari Kat Planı Mobilya, Kapı, Pencere ve Tesisat Sembolleri Tespiti",
     "architecture": "yolo26s",
     "mAP50": 70.84,
+    "mAP50_95": 39.03,
+    "F1": 62.39,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/mimari-kat-plani-mobilya-kapi-pencere-ve-tesisat-sembolleri-tespiti-4"
+  },
+  {
+    "name": "Mimari Kat Planı Mobilya, Kapı, Pencere ve Tesisat Sembolleri Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 70.84,
     "mAP50_95": 38.95,
     "F1": 64.67,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/mimari-kat-plani-mobilya-kapi-pencere-ve-tesisat-sembolleri-tespiti-2"
@@ -1542,5 +1630,29 @@
     "mAP50_95": 43.46,
     "F1": 59.3,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yol-calismasi-kkd-ve-koni"
+  },
+  {
+    "name": "Genel Amaçlı 20 Sınıf Günlük Nesne Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 65.69,
+    "mAP50_95": 50.05,
+    "F1": 64.43,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/genel-amacli-20-sinif-gunluk-nesne-tespiti"
+  },
+  {
+    "name": "Hava Görüntüsünden Çoklu Kara Aracı Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 56.75,
+    "mAP50_95": 39.53,
+    "F1": 58.52,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/hava-goruntusunden-coklu-kara-araci-tespiti"
+  },
+  {
+    "name": "Rüzgar Türbini Kanat Hasarı ve Yüzey Kusuru Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 17.18,
+    "mAP50_95": 7.43,
+    "F1": 22.92,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/ruzgar-turbini-kanat-hasari-ve-yuzey-kusuru-tespiti"
   }
 ]

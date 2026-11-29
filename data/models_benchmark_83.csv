@@ -29,6 +29,7 @@ Elektrik Devre Şeması Sembol ve Bileşen Tespiti (6 Sınıf),yolo26s,97.87,69.
 İHA Araştırmaları İçin Gazebo Tabanlı Hava Hedefi Tespiti,yolo26s,97.63,74.61,93.0,https://evren.ssyz.org.tr/models/u19979974710e/iha-arastirmalari-icin-gazebo-tabanli-hava-hedefi-tespiti
 Karayolu Trafik Levhaları ve Trafik Işıkları Tespiti (21 Dengeli Sınıf),yolo26s,97.47,81.97,76.78,https://evren.ssyz.org.tr/models/u19979974710e/karayolu-trafik-levhalari-ve-trafik-isiklari-tespiti-21-dengeli-sinif
 Elektronik Devre Elemanı ve Kart Kusuru Tespiti,yolo26s,97.37,73.95,96.05,https://evren.ssyz.org.tr/models/u19979974710e/elektronik-devre-elemani-ve-kart-kusuru-tespiti
+Elektronik Devre Elemanı ve Kart Kusuru Tespiti,yolo26s,97.14,74.54,96.2,https://evren.ssyz.org.tr/models/u19979974710e/elektronik-devre-elemani-ve-kart-kusuru-tespiti-2
 Havadan Renkli Küre Hedef,yolo26s,97.0,0.0,78.2,https://evren.ssyz.org.tr/models/u19979974710e/havadan-renkli-kure-hedef
 Tekne ve Gemi Sınıflı Deniz Aracı Tespiti,yolo26s,97.0,71.41,47.79,https://evren.ssyz.org.tr/models/u19979974710e/tekne-ve-gemi-sinifli-deniz-araci-tespiti
 Laparoskopik Cerrahi Aletleri Tespiti,yolo11s,96.95,63.99,94.75,https://evren.ssyz.org.tr/models/u19979974710e/laparoskopik-cerrahi-aletleri-tespiti
@@ -46,6 +47,7 @@ Depo ve Fabrikada Forklift Araç Tespiti,yolo26s,96.12,72.12,93.29,https://evren
 Liman Kamyon Şasi Durum Tespiti (Yüklü / Boş / Çalışıyor) v2,yolo26s,95.73,84.4,94.08,https://evren.ssyz.org.tr/models/u19979974710e/liman-kamyon-sasi-durum-tespiti-yuklu-bos-calisiyor-v2
 Endüstriyel Yüzey Kusuru,yolo26s,95.7,0.0,93.01,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-yuzey-kusuru
 Gazlı İçecek Şişesi Marka Tespiti,yolo26s,95.69,55.16,92.83,https://evren.ssyz.org.tr/models/u19979974710e/gazli-icecek-sisesi-marka-tespiti
+Şantiye Baret ve Baş Koruma Ekipmanı Tespiti,yolo26s,95.57,64.53,92.48,https://evren.ssyz.org.tr/models/u19979974710e/santiye-baret-ve-bas-koruma-ekipmani-tespiti-2
 "Karayolu Trafik İşaretleri, Hız Sınırı ve Sinyalizasyon Tespiti (23 Sınıf)",yolo26s,95.53,80.05,92.58,https://evren.ssyz.org.tr/models/u19979974710e/karayolu-trafik-isaretleri-hiz-siniri-ve-sinyalizasyon-tespiti-23-sinif
 Şantiye Baret ve Baş Koruma Ekipmanı Tespiti,yolo26s,95.43,64.35,92.44,https://evren.ssyz.org.tr/models/u19979974710e/santiye-baret-ve-bas-koruma-ekipmani-tespiti
 Abdominal Karın MR Görüntülerinde Bölge Tespiti,yolo26s,95.3,56.58,95.0,https://evren.ssyz.org.tr/models/u19979974710e/abdominal-karin-mr-goruntulerinde-bolge-tespiti
@@ -61,6 +63,7 @@ Yaban Hayatı ve Çöl Faunası Tespiti,yolo26s,93.96,61.18,91.0,https://evren.s
 Geniş Ölçekli Karayolu Ağır Vasıta ve Kamyon Tespiti (4 Sınıf),yolo26s,93.78,67.33,88.97,https://evren.ssyz.org.tr/models/u19979974710e/genis-olcekli-karayolu-agir-vasita-ve-kamyon-tespiti-4-sinif
 "Şantiye Ekskavatör, Yükleyici, Damperli Kamyon ve Araç Tespiti (6 Sınıf)",yolo26s,93.67,77.99,90.48,https://evren.ssyz.org.tr/models/u19979974710e/santiye-ekskavator-yukleyici-damperli-kamyon-ve-arac-tespiti-6-sinif
 Denizcilik ve Liman Güvenliği Gemi Türleri Tespiti,yolo26s,93.53,81.93,89.42,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti
+Kamusal Alan Yüz ve Maske Kullanımı Tespiti,yolo26s,93.52,70.2,91.56,https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti-2
 Kamusal Alan Yüz ve Maske Kullanımı Tespiti,yolo26s,93.49,70.5,91.51,https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti
 Şehir İçi Araç ve Yaya Tespiti,yolo26s,93.42,0.0,87.69,https://evren.ssyz.org.tr/models/u19979974710e/sehir-ici-arac-ve-yaya-tespiti
 Saha ve Laboratuvar Robotik Sistem Tespiti,yolo26s,93.36,77.32,92.64,https://evren.ssyz.org.tr/models/u19979974710e/saha-ve-laboratuvar-robotik-sistem-tespiti
@@ -73,6 +76,7 @@ UML Diyagram Ana Öğeleri Tespiti (6 Çekirdek Sınıf) v2,yolo26s,92.61,70.08,
 Hücre Mitoz Bölünme Tespiti,yolo26s,92.5,0.0,86.91,https://evren.ssyz.org.tr/models/u19979974710e/hucre-mitoz-bolunme-tespiti
 İHA ve Çok Rotorlu Drone Türleri Tespiti,yolo26s,92.44,67.48,88.69,https://evren.ssyz.org.tr/models/u19979974710e/iha-ve-cok-rotorlu-drone-turleri-tespiti
 Baz İstasyonu Kulesi Muayene,yolo26s,92.38,0.0,87.2,https://evren.ssyz.org.tr/models/u19979974710e/baz-istasyonu-kulesi-muayene
+Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti,yolo26s,91.97,81.15,86.09,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-2
 Pirinç ve Tahıl Zararlıları,yolo26s,91.49,0.0,88.39,https://evren.ssyz.org.tr/models/u19979974710e/pirinc-ve-tahil-zararlilari
 Ormancılık ve Tarım Alanlarında Ağaç Gövdesi Tespiti,yolo26s,91.25,56.1,86.01,https://evren.ssyz.org.tr/models/u19979974710e/ormancilik-ve-tarim-alanlarinda-agac-govdesi-tespiti
 Termal Kamerada İşçi Duruşu ve Isı İşareti Tespiti,yolo26s,91.23,74.53,88.43,https://evren.ssyz.org.tr/models/u19979974710e/termal-kamerada-isci-durusu-ve-isi-isareti-tespiti
@@ -116,6 +120,7 @@ Depo ve Antrepo İçi Forklift ve Çalışan Güvenliği Tespiti,yolo26s,84.49,6
 "Yangın, Alev ve Patlama Olayı Tespiti",yolo26s,84.44,62.55,81.75,https://evren.ssyz.org.tr/models/u19979974710e/yangin-alev-ve-patlama-olayi-tespiti
 Mikroskopta Mikroglia Hücresi Aktivasyon Durumu Tespiti,yolo11s,84.44,37.94,79.13,https://evren.ssyz.org.tr/models/u19979974710e/mikroskopta-mikroglia-hucresi-aktivasyon-durumu-tespiti
 Çok Sınıflı Cilt Lezyonu Tespiti,yolo26s,84.42,54.04,82.35,https://evren.ssyz.org.tr/models/u19979974710e/cok-sinifli-cilt-lezyonu-tespiti
+Depo ve Lojistik Alanı Forklift ve Yaya Güvenliği Tespiti,yolo26s,84.35,60.96,84.08,https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-lojistik-alani-forklift-ve-yaya-guvenligi-tespiti-2
 Çok Sınıflı Trafik Levhası Tanıma — D-FINE-M (49 Sınıf),dfine-m,84.32,71.5,84.78,https://evren.ssyz.org.tr/models/u19979974710e/cok-sinifli-trafik-levhasi-tanima-d-fine-m-49-sinif
 ASL İşaret Dili Harfleri,yolo26s,84.18,69.95,71.62,https://evren.ssyz.org.tr/models/u19979974710e/asl-isaret-dili-harfleri
 Güneş Paneli Elektrolüminesans Hücre Kusuru Tespiti v2,yolo26s,84.15,61.09,78.33,https://evren.ssyz.org.tr/models/u19979974710e/gunes-paneli-elektroluminesans-hucre-kusuru-tespiti-v2
@@ -134,10 +139,12 @@ Hava ve İHA Görüntülerinden Otomobil ve Kamyon Tespiti (2 Sınıf),yolo26s,8
 Havadan Sığır ve Büyükbaş,yolo26s,81.57,41.12,81.01,https://evren.ssyz.org.tr/models/u19979974710e/havadan-sigir-ve-buyukbas
 Sağlam ve Hasarlı Elma Kalite Ayrıştırma Tespiti (2 Sınıf),yolo26s,81.41,54.01,79.41,https://evren.ssyz.org.tr/models/u19979974710e/saglam-ve-hasarli-elma-kalite-ayristirma-tespiti-2-sinif
 Kentsel Trafik Yaya ve Çoklu Araç Tespiti,yolo26s,81.4,60.5,77.81,https://evren.ssyz.org.tr/models/u19979974710e/kentsel-trafik-yaya-ve-coklu-arac-tespiti
+"İnşaat İskelesi, Merdiven ve Yüksekte Çalışma Baret Güvenliği Tespiti",yolo26s,81.25,61.85,68.06,https://evren.ssyz.org.tr/models/u19979974710e/insaat-iskelesi-merdiven-ve-yuksekte-calisma-baret-guvenligi-tespiti-4
 "Cilt Lezyonu Tespiti — RF-DETR-Base (DINOv2, 4 Sınıf)",rfdetr-base,81.17,56.8,78.17,https://evren.ssyz.org.tr/models/u19979974710e/cilt-lezyonu-tespiti-rf-detr-base-dinov2-4-sinif
 Şantiye Personeli KKD Kullanım ve Güvenlik İhlali Tespiti (12 Sınıf),yolo26s,80.81,58.33,81.95,https://evren.ssyz.org.tr/models/u19979974710e/santiye-personeli-kkd-kullanim-ve-guvenlik-ihlali-tespiti-12-sinif
 Su Altı Deniz Canlıları ve Habitat Nesne Tespiti,yolo26s,80.75,47.57,77.86,https://evren.ssyz.org.tr/models/u19979974710e/su-alti-deniz-canlilari-ve-habitat-nesne-tespiti
 Cam Bilye Tespiti,yolo26s,80.01,36.13,82.44,https://evren.ssyz.org.tr/models/u19979974710e/cam-bilye-tespiti
+Yaban Hayatı Koruma ve Büyük Kedi Türleri Tespiti,yolo26s,79.99,59.9,75.22,https://evren.ssyz.org.tr/models/u19979974710e/yaban-hayati-koruma-ve-buyuk-kedi-turleri-tespiti-2
 "Diş Röntgeni Çürük, Dolgu, Gömülü Diş ve İmplant Tespiti",yolo26s,79.8,51.15,73.02,https://evren.ssyz.org.tr/models/u19979974710e/dis-rontgeni-curuk-dolgu-gomulu-dis-ve-implant-tespiti
 "İnşaat İskelesi, Merdiven ve Yüksekte Çalışma Baret Güvenliği Tespiti",yolo26s,79.78,61.42,67.69,https://evren.ssyz.org.tr/models/u19979974710e/insaat-iskelesi-merdiven-ve-yuksekte-calisma-baret-guvenligi-tespiti-2
 "Cilt Lezyonu Tespiti — YOLO26l (768 px, 4 Sınıf)",yolo26l,79.76,54.03,73.21,https://evren.ssyz.org.tr/models/u19979974710e/cilt-lezyonu-tespiti-yolo26l-768-px-4-sinif
@@ -162,10 +169,12 @@ Akvaryum Deniz Canlıları,yolo26s,76.96,46.85,74.37,https://evren.ssyz.org.tr/m
 Diş Çürüğü Tespiti,yolo26s,76.86,42.75,72.88,https://evren.ssyz.org.tr/models/u19979974710e/dis-curugu-tespiti
 Dermatoskopik Cilt Lezyonu Lokalizasyon ve Tür Tespiti (6 Sınıf),yolo26s,76.69,50.5,73.07,https://evren.ssyz.org.tr/models/u19979974710e/dermatoskopik-cilt-lezyonu-lokalizasyon-ve-tur-tespiti-6-sinif
 Endüstriyel Saha Kask ve KKD Güvenlik Tespiti,yolo26s,76.57,49.53,73.84,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-saha-kask-ve-kkd-guvenlik-tespiti
+"Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti",yolo26s,76.45,48.86,73.72,https://evren.ssyz.org.tr/models/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-2
 Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti,yolo26s,75.81,50.59,0.0,https://evren.ssyz.org.tr/models/u19979974710e/nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti
 Geri Dönüşüm Cam ve PET Şişe Ayrıştırma Modeli (6 Sınıf) v2,yolo26s,74.97,56.29,70.45,https://evren.ssyz.org.tr/models/u19979974710e/geri-donusum-cam-ve-pet-sise-ayristirma-modeli-6-sinif-v2
 "Doğal Afet Sahneleri, Hasar ve Acil Durum Unsurları Tespiti",yolo26s,74.91,36.96,70.19,https://evren.ssyz.org.tr/models/u19979974710e/dogal-afet-sahneleri-hasar-ve-acil-durum-unsurlari-tespiti
 Bağ ve Üzüm Salkımı Hasat Noktası Tespiti,yolo26s,74.4,47.31,70.62,https://evren.ssyz.org.tr/models/u19979974710e/bag-ve-uzum-salkimi-hasat-noktasi-tespiti
+Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti,yolo26s,74.33,54.22,71.85,https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-4
 Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti (4 Sınıf),yolo11s,74.3,55.93,71.41,https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-4-sinif
 FLIR Termal ve RGB Çok Modlu Trafik Nesnesi Tespiti,yolo26s,74.28,71.16,73.33,https://evren.ssyz.org.tr/models/u19979974710e/flir-termal-ve-rgb-cok-modlu-trafik-nesnesi-tespiti
 Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti,yolo26s,74.11,54.43,71.53,https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-2
@@ -177,6 +186,7 @@ Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti,yolo26s,73.87,54.49,71.
 Mikroskobik Asbest Lifi Kalın Koyu/Açık İz Tespiti (2 Sınıf) v2,yolo11s,73.7,41.88,70.22,https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-asbest-lifi-kalin-koyuacik-iz-tespiti-2-sinif-v2
 Liman ve Lojistik Yük Konteyneri Yönelim Tespiti,yolo26s,73.34,54.31,73.77,https://evren.ssyz.org.tr/models/u19979974710e/liman-ve-lojistik-yuk-konteyneri-yonelim-tespiti-3
 Hava Görüntülerinden İnek ve Büyükbaş Hayvan Tespiti,yolo11s,73.33,35.09,72.98,https://evren.ssyz.org.tr/models/u19979974710e/hava-goruntulerinden-inek-ve-buyukbas-hayvan-tespiti
+Liman ve Lojistik Yük Konteyneri Yönelim Tespiti,yolo26s,73.26,54.06,73.86,https://evren.ssyz.org.tr/models/u19979974710e/liman-ve-lojistik-yuk-konteyneri-yonelim-tespiti-4
 Liman ve Lojistik Yük Konteyneri Yönelim Tespiti,yolo26s,73.12,54.23,73.01,https://evren.ssyz.org.tr/models/u19979974710e/liman-ve-lojistik-yuk-konteyneri-yonelim-tespiti
 Liman ve Lojistik Yük Konteyneri Yönelim Tespiti,yolo26s,73.06,55.02,73.51,https://evren.ssyz.org.tr/models/u19979974710e/liman-ve-lojistik-yuk-konteyneri-yonelim-tespiti-2
 "Geniş Ölçekli Yangın Alevi, Duman ve Yanlış Alarm Eleme Modeli (3 Sınıf)",yolo26s,72.69,49.77,73.49,https://evren.ssyz.org.tr/models/u19979974710e/genis-olcekli-yangin-alevi-duman-ve-yanlis-alarm-eleme-modeli-3-sinif
@@ -187,8 +197,12 @@ Spektrogram Üzerinde Radyo Sinyali ve Parazit Tespiti,yolo26s,72.03,32.43,71.99
 "Askeri ve Sivil Helikopter, Savaş/Nakliye Uçağı Tespiti (5 Sınıf)",yolo26s,71.46,48.5,53.36,https://evren.ssyz.org.tr/models/u19979974710e/askeri-ve-sivil-helikopter-savasnakliye-ucagi-tespiti-5-sinif
 Kaynak Dikişi Kalite ve Hata Tespiti (Sağlam / Hatalı / Kusurlu),yolo26s,71.2,41.29,67.43,https://evren.ssyz.org.tr/models/u19979974710e/kaynak-dikisi-kalite-ve-hata-tespiti-saglam-hatali-kusurlu
 Kişisel Koruyucu Donanım (KKD — 6 Çekirdek Sınıf) Tespiti v2,yolo26s,71.08,54.86,70.67,https://evren.ssyz.org.tr/models/u19979974710e/kisisel-koruyucu-donanim-kkd-6-cekirdek-sinif-tespiti-v2
+"Mimari Kat Planı Mobilya, Kapı, Pencere ve Tesisat Sembolleri Tespiti",yolo26s,70.84,39.03,62.39,https://evren.ssyz.org.tr/models/u19979974710e/mimari-kat-plani-mobilya-kapi-pencere-ve-tesisat-sembolleri-tespiti-4
 "Mimari Kat Planı Mobilya, Kapı, Pencere ve Tesisat Sembolleri Tespiti",yolo26s,70.84,38.95,64.67,https://evren.ssyz.org.tr/models/u19979974710e/mimari-kat-plani-mobilya-kapi-pencere-ve-tesisat-sembolleri-tespiti-2
 Çok Türlü Balık Tespiti,yolo26s,70.51,51.92,45.9,https://evren.ssyz.org.tr/models/u19979974710e/cok-turlu-balik-tespiti
 "Depo ve Lojistik Forklift, Palet, Transpalet ve Personel Tespiti (7 Sınıf)",yolo26s,70.48,39.93,39.4,https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-lojistik-forklift-palet-transpalet-ve-personel-tespiti-7-sinif
 "Mimari Kat Planı Kapı, Pencere ve Mobilya Sembolleri Tespiti (16 Sınıf)",yolo26s,70.39,38.99,65.11,https://evren.ssyz.org.tr/models/u19979974710e/mimari-kat-plani-kapi-pencere-ve-mobilya-sembolleri-tespiti-16-sinif
 Yol Çalışması KKD ve Koni,yolo26s,70.0,43.46,59.3,https://evren.ssyz.org.tr/models/u19979974710e/yol-calismasi-kkd-ve-koni
+Genel Amaçlı 20 Sınıf Günlük Nesne Tespiti,yolo26s,65.69,50.05,64.43,https://evren.ssyz.org.tr/models/u19979974710e/genel-amacli-20-sinif-gunluk-nesne-tespiti
+Hava Görüntüsünden Çoklu Kara Aracı Tespiti,yolo26s,56.75,39.53,58.52,https://evren.ssyz.org.tr/models/u19979974710e/hava-goruntusunden-coklu-kara-araci-tespiti
+Rüzgar Türbini Kanat Hasarı ve Yüzey Kusuru Tespiti,yolo26s,17.18,7.43,22.92,https://evren.ssyz.org.tr/models/u19979974710e/ruzgar-turbini-kanat-hasari-ve-yuzey-kusuru-tespiti

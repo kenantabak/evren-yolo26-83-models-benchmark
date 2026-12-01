@@ -8,6 +8,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/satranc-tahtasinda-tas-konum-ve-renk-tespiti-12-sinif"
   },
   {
+    "name": "Zeytin Meyvesi Olgunluk Aşaması Sınıflandırma Tespiti (3 Sınıf)-yolo26s",
+    "architecture": "yolo26s",
+    "mAP50": 99.5,
+    "mAP50_95": 87.82,
+    "F1": 99.63,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/zeytin-meyvesi-olgunluk-asamasi-siniflandirma-tespiti-3-sinif-yolo26s"
+  },
+  {
     "name": "Yer Fıstığı Küf ve Kalite",
     "architecture": "yolo26s",
     "mAP50": 99.5,

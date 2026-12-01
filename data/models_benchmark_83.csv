@@ -7,9 +7,12 @@ Diz Röntgeninde Ön Çapraz Bağ (ACL) Bölgesi Tespiti,yolo26s,99.5,75.06,100.
 Endüstriyel Robotik RoboCup@Work Parça Tespiti,yolo26s,99.49,91.46,99.36,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-robotik-robocupwork-parca-tespiti
 Yüzey ve Yapısal Çatlak Tespiti (320px Hafif Model),yolo26s,99.34,74.78,98.69,https://evren.ssyz.org.tr/models/u19979974710e/yuzey-ve-yapisal-catlak-tespiti-320px-hafif-model
 Biyomedikal Mikroskopide Kist (D. Brasiliensis) Tespiti,yolo26s,99.28,75.66,98.04,https://evren.ssyz.org.tr/models/u19979974710e/biyomedikal-mikroskopide-kist-d-brasiliensis-tespiti
+Endüstriyel Robotik RoboCup@Work Parça Tespiti,yolo11s,99.27,92.56,99.34,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-robotik-robocupwork-parca-tespiti-2
+Su Ürünleri Beyaz Tepsi Yavru Balık (20 Balık) Tespiti,yolo11s,99.27,69.66,97.71,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-20-balik-tespiti-2
 Yol ve Trafik İşareti Yön Tespiti (Dur / Sola Dönüş / Sağa Dönüş) v2,yolo26s,99.26,94.75,98.19,https://evren.ssyz.org.tr/models/u19979974710e/yol-ve-trafik-isareti-yon-tespiti-dur-sola-donus-saga-donus-v2
 Su Ürünleri Yavru Balık (Oreochromis Niloticus) Sayımı,yolo26s,99.24,75.05,97.81,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-yavru-balik-oreochromis-niloticus-sayimi
 Deniz Gözetiminde Savaş Gemisi Tespiti,yolo26s,99.23,80.85,98.46,https://evren.ssyz.org.tr/models/u19979974710e/deniz-gozetiminde-savas-gemisi-tespiti
+Biyomedikal Mikroskopide Kist (D. Brasiliensis) Tespiti,yolo11s,99.21,76.47,96.86,https://evren.ssyz.org.tr/models/u19979974710e/biyomedikal-mikroskopide-kist-d-brasiliensis-tespiti-2
 Profil Bilgi Kartı Tespiti,yolo26s,99.15,0.0,97.39,https://evren.ssyz.org.tr/models/u19979974710e/profil-bilgi-karti-tespiti
 Baskılı Devre Kartı (PCB) 6 Üretim Kusuru Tespiti Modeli,yolo11s,99.15,60.63,98.55,https://evren.ssyz.org.tr/models/u19979974710e/baskili-devre-karti-pcb-6-uretim-kusuru-tespiti-modeli
 Su Ürünleri Beyaz Tepsi Yavru Balık (20 Balık) Tespiti,yolo26s,99.09,67.16,97.57,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-20-balik-tespiti
@@ -20,9 +23,11 @@ Perakende ve Manav Taze Meyve Sebze Tespiti (22 Sınıf),yolo26s,98.94,86.8,97.1
 El İşareti Rakam Tanıma,yolo26s,98.78,0.0,97.04,https://evren.ssyz.org.tr/models/u19979974710e/el-isareti-rakam-tanima
 Mango Meyvesi Olgunluk Derecesi Tespiti,yolo26s,98.78,91.69,95.97,https://evren.ssyz.org.tr/models/u19979974710e/mango-meyvesi-olgunluk-derecesi-tespiti
 Hurma Ağacı Budama ve Kesim Noktası Tespiti,yolo26s,98.6,75.34,98.14,https://evren.ssyz.org.tr/models/u19979974710e/hurma-agaci-budama-ve-kesim-noktasi-tespiti
+Laboratuvar Meyve Sineği Davranış ve Konum Tespiti,yolo11s,98.55,85.99,96.23,https://evren.ssyz.org.tr/models/u19979974710e/laboratuvar-meyve-sinegi-davranis-ve-konum-tespiti-2
 Satranç Taşları Tespiti,yolo26s,98.53,0.0,90.99,https://evren.ssyz.org.tr/models/u19979974710e/satranc-taslari-tespiti
 Endüstriyel KKD Tespiti Pro,yolo26x,98.48,86.17,97.16,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-kkd-tespiti-pro
 Havalimanı Apron ve Pist Bölgesi Nesne Tespiti,yolo11s,98.46,80.53,97.57,https://evren.ssyz.org.tr/models/u19979974710e/havalimani-apron-ve-pist-bolgesi-nesne-tespiti
+Su Ürünleri Beyaz Tepsi Yavru Balık (10 Balık) Tespiti,yolo11s,98.46,81.92,97.47,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-10-balik-tespiti-2
 Endüstriyel KKD Tespiti,yolo26s,98.44,83.37,96.89,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-kkd-tespiti
 Enerji İletim Hattı İzolatör ve Pim Kusuru Tespiti,yolo11s,98.26,74.11,95.3,https://evren.ssyz.org.tr/models/u19979974710e/enerji-iletim-hatti-izolator-ve-pim-kusuru-tespiti
 Elektrik İletim Hattı İzolatör Yüzey Hasarı ve Kusur Tespiti,yolo26s,98.26,74.58,96.84,https://evren.ssyz.org.tr/models/u19979974710e/elektrik-iletim-hatti-izolator-yuzey-hasari-ve-kusur-tespiti
@@ -74,10 +79,12 @@ Hidroponik Marul Fidesi Büyüme Evreleri ve Viyol Tespiti,yolo26s,94.51,72.08,9
 Orman Yangını Dumanı Tespiti,yolo26s,93.96,0.0,90.0,https://evren.ssyz.org.tr/models/u19979974710e/orman-yangini-dumani-tespiti
 Yaban Hayatı ve Çöl Faunası Tespiti,yolo26s,93.96,61.18,91.0,https://evren.ssyz.org.tr/models/u19979974710e/yaban-hayati-ve-col-faunasi-tespiti
 Geniş Ölçekli Karayolu Ağır Vasıta ve Kamyon Tespiti (4 Sınıf),yolo26s,93.78,67.33,88.97,https://evren.ssyz.org.tr/models/u19979974710e/genis-olcekli-karayolu-agir-vasita-ve-kamyon-tespiti-4-sinif
+"Ev ve Çalışma Odası Masa, Kitaplık, Raf ve Bitki Tespiti",yolo11s,93.78,85.84,18.31,https://evren.ssyz.org.tr/models/u19979974710e/ev-ve-calisma-odasi-masa-kitaplik-raf-ve-bitki-tespiti-2
 "Şantiye Ekskavatör, Yükleyici, Damperli Kamyon ve Araç Tespiti (6 Sınıf)",yolo26s,93.67,77.99,90.48,https://evren.ssyz.org.tr/models/u19979974710e/santiye-ekskavator-yukleyici-damperli-kamyon-ve-arac-tespiti-6-sinif
 Denizcilik ve Liman Güvenliği Gemi Türleri Tespiti,yolo26s,93.53,81.93,89.42,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-liman-guvenligi-gemi-turleri-tespiti
 Kamusal Alan Yüz ve Maske Kullanımı Tespiti,yolo26s,93.52,70.2,91.56,https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti-2
 Kamusal Alan Yüz ve Maske Kullanımı Tespiti,yolo26s,93.49,70.5,91.51,https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti
+Su Ürünleri Beyaz Tepsi Yavru Balık (30 Balık) Tespiti,yolo11s,93.46,60.55,0.03,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-30-balik-tespiti-2
 Şehir İçi Araç ve Yaya Tespiti,yolo26s,93.42,0.0,87.69,https://evren.ssyz.org.tr/models/u19979974710e/sehir-ici-arac-ve-yaya-tespiti
 Saha ve Laboratuvar Robotik Sistem Tespiti,yolo26s,93.36,77.32,92.64,https://evren.ssyz.org.tr/models/u19979974710e/saha-ve-laboratuvar-robotik-sistem-tespiti
 Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti,yolo26s,93.29,82.47,89.02,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti
@@ -90,8 +97,10 @@ UML Diyagram Ana Öğeleri Tespiti (6 Çekirdek Sınıf) v2,yolo26s,92.61,70.08,
 Hücre Mitoz Bölünme Tespiti,yolo26s,92.5,0.0,86.91,https://evren.ssyz.org.tr/models/u19979974710e/hucre-mitoz-bolunme-tespiti
 İHA ve Çok Rotorlu Drone Türleri Tespiti,yolo26s,92.44,67.48,88.69,https://evren.ssyz.org.tr/models/u19979974710e/iha-ve-cok-rotorlu-drone-turleri-tespiti
 Baz İstasyonu Kulesi Muayene,yolo26s,92.38,0.0,87.2,https://evren.ssyz.org.tr/models/u19979974710e/baz-istasyonu-kulesi-muayene
+Tarımsal Bahçe Görüntülerinde Narenciye Meyvesi Tespiti,yolo11s,92.32,69.16,86.27,https://evren.ssyz.org.tr/models/u19979974710e/tarimsal-bahce-goruntulerinde-narenciye-meyvesi-tespiti-2
 Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti,yolo26s,91.97,81.15,86.09,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti-2
 Pirinç ve Tahıl Zararlıları,yolo26s,91.49,0.0,88.39,https://evren.ssyz.org.tr/models/u19979974710e/pirinc-ve-tahil-zararlilari
+Şehir İçi Trafik ve Toplu Taşıma Araç Tespiti,yolo11s,91.28,69.65,85.11,https://evren.ssyz.org.tr/models/u19979974710e/sehir-ici-trafik-ve-toplu-tasima-arac-tespiti-2
 Ormancılık ve Tarım Alanlarında Ağaç Gövdesi Tespiti,yolo26s,91.25,56.1,86.01,https://evren.ssyz.org.tr/models/u19979974710e/ormancilik-ve-tarim-alanlarinda-agac-govdesi-tespiti
 Termal Kamerada İşçi Duruşu ve Isı İşareti Tespiti,yolo26s,91.23,74.53,88.43,https://evren.ssyz.org.tr/models/u19979974710e/termal-kamerada-isci-durusu-ve-isi-isareti-tespiti
 Kan Hücresi Sayım Modeli,yolo26s,91.22,0.0,88.91,https://evren.ssyz.org.tr/models/u19979974710e/kan-hucresi-sayim-modeli
@@ -100,6 +109,9 @@ Kent İçi Yol Kasis ve Hız Kesici Engel Tespiti,yolo26s,90.82,50.43,89.61,http
 Otoyol ve Açık Alan Genel Nesne Tespiti,yolo26s,90.64,63.16,51.87,https://evren.ssyz.org.tr/models/u19979974710e/otoyol-ve-acik-alan-genel-nesne-tespiti
 "Su Altı Balık, Kaplumbağa ve Deniz Atığı Tespiti",yolo26s,90.48,59.87,86.86,https://evren.ssyz.org.tr/models/u19979974710e/su-alti-balik-kaplumbaga-ve-deniz-atigi-tespiti
 Enerji ve İletişim Hattı Kablo Kopması ile Yıldırım Hasarı Tespiti,yolo26s,90.46,43.1,86.58,https://evren.ssyz.org.tr/models/u19979974710e/enerji-ve-iletisim-hatti-kablo-kopmasi-ile-yildirim-hasari-tespiti
+Endüstriyel Kişisel Koruyucu Donanım (KKD) Tespiti,yolo11s,90.39,65.54,82.27,https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-kisisel-koruyucu-donanim-kkd-tespiti-2
+Su Ürünleri Beyaz Tepsi Yavru Balık (50 Balık) Tespiti,yolo11s,90.37,63.74,84.72,https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-50-balik-tespiti-2
+Pamuk Tarımı Zararlı Böcek Türleri Tespiti,yolo11s,90.37,63.78,66.85,https://evren.ssyz.org.tr/models/u19979974710e/pamuk-tarimi-zararli-bocek-turleri-tespiti-2
 Yaban Hayatı ve Vahşi Hayvan Tespiti,yolo26s,90.31,74.78,88.29,https://evren.ssyz.org.tr/models/u19979974710e/yaban-hayati-ve-vahsi-hayvan-tespiti
 "İş Sahası Kask ve Ceket Uyumu (Güvenli, Güvensiz) Tespiti",yolo26s,90.26,60.36,87.66,https://evren.ssyz.org.tr/models/u19979974710e/is-sahasi-kask-ve-ceket-uyumu-guvenli-guvensiz-tespiti
 Deniz Tabanı Kabuklu Yuvası (Nephrops) Ekoloji Tespiti,yolo26s,90.21,67.17,86.85,https://evren.ssyz.org.tr/models/u19979974710e/deniz-tabani-kabuklu-yuvasi-nephrops-ekoloji-tespiti
@@ -107,6 +119,7 @@ Halo Infinite Karakter Tespiti,yolo26s,90.09,0.0,86.45,https://evren.ssyz.org.tr
 İş Sahası Kask ve Ceket Uyumu Tespiti,yolo26s,90.06,60.08,86.34,https://evren.ssyz.org.tr/models/u19979974710e/is-sahasi-kask-ve-ceket-uyumu-tespiti
 Elektrik Devre Sembolleri,yolo26s,90.03,0.0,87.2,https://evren.ssyz.org.tr/models/u19979974710e/elektrik-devre-sembolleri
 "Yüz Maskesi Kullanım Durumu Tespiti (Doğru, Yanlış, Maskesiz)",yolo26s,89.82,75.54,87.03,https://evren.ssyz.org.tr/models/u19979974710e/yuz-maskesi-kullanim-durumu-tespiti-dogru-yanlis-maskesiz
+Asfalt Yol Hız Kesici Kasis ve Tümsek Tespiti,yolo11s,89.77,48.1,81.82,https://evren.ssyz.org.tr/models/u19979974710e/asfalt-yol-hiz-kesici-kasis-ve-tumsek-tespiti-2
 Pamuk Tarımı Zararlı Böcek Türleri Tespiti,yolo26s,89.36,59.6,70.56,https://evren.ssyz.org.tr/models/u19979974710e/pamuk-tarimi-zararli-bocek-turleri-tespiti
 Asfalt Yol Hız Kesici Kasis ve Tümsek Tespiti,yolo26s,89.33,45.59,82.8,https://evren.ssyz.org.tr/models/u19979974710e/asfalt-yol-hiz-kesici-kasis-ve-tumsek-tespiti
 Otonom Mobil Robot ve Endüstriyel Robot Tespiti,yolo26s,89.1,72.5,86.19,https://evren.ssyz.org.tr/models/u19979974710e/otonom-mobil-robot-ve-endustriyel-robot-tespiti
@@ -125,12 +138,14 @@ Su Ürünleri Beyaz Tepsi Yavru Balık (50 Balık) Tespiti,yolo26s,87.33,57.09,8
 Termal Çita ve İnsan Tespiti,yolo26s,87.32,0.0,80.59,https://evren.ssyz.org.tr/models/u19979974710e/termal-cita-ve-insan-tespiti
 Elektronik Atık (E-Atık) Donanım ve Kablo Türleri Tespiti,yolo26s,87.24,68.41,85.7,https://evren.ssyz.org.tr/models/u19979974710e/elektronik-atik-e-atik-donanim-ve-kablo-turleri-tespiti
 Futbol Oyuncu ve Top Tespiti,yolo26s,87.23,0.0,87.85,https://evren.ssyz.org.tr/models/u19979974710e/futbol-oyuncu-ve-top-tespiti
+Kentsel Çevre ve Atık Alanı Tespit Veri Seti,yolo11s,87.1,52.56,82.14,https://evren.ssyz.org.tr/models/u19979974710e/kentsel-cevre-ve-atik-alani-tespit-veri-seti-2
 Şantiye Personeli Baret ve Reflektörlü Yelek Güvenlik İhlali Tespiti,yolo26s,87.02,50.59,81.72,https://evren.ssyz.org.tr/models/u19979974710e/santiye-personeli-baret-ve-reflektorlu-yelek-guvenlik-ihlali-tespiti
 "Basketbol Sahası, Pota, Top ve Oyuncu Tespiti",yolo26s,86.76,57.33,84.36,https://evren.ssyz.org.tr/models/u19979974710e/basketbol-sahasi-pota-top-ve-oyuncu-tespiti
 Sentetik Trafik Araç ve Yaya,yolo26s,86.72,0.0,88.45,https://evren.ssyz.org.tr/models/u19979974710e/sentetik-trafik-arac-ve-yaya
 Yüzme Havuzu Yüzücü ve Gözlemci Güvenlik Tespiti (2 Sınıf) v2,yolo26s,86.46,59.7,84.68,https://evren.ssyz.org.tr/models/u19979974710e/yuzme-havuzu-yuzucu-ve-gozlemci-guvenlik-tespiti-2-sinif-v2
 Dental Radyografi Tespiti,yolo26s,86.19,0.0,82.44,https://evren.ssyz.org.tr/models/u19979974710e/dental-radyografi-tespiti
 "Su Altı Çöp, Atık ve Deniz Tabanı Nesne Tespiti",yolo26s,86.18,56.23,83.67,https://evren.ssyz.org.tr/models/u19979974710e/su-alti-cop-atik-ve-deniz-tabani-nesne-tespiti
+"Basketbol Sahası Oyuncu, Top, Pota ve Hakem Tespiti",yolo11s,86.01,63.66,86.4,https://evren.ssyz.org.tr/models/u19979974710e/basketbol-sahasi-oyuncu-top-pota-ve-hakem-tespiti-2
 İlaç ve Tablet Tanıma,yolo26s,85.31,0.0,85.19,https://evren.ssyz.org.tr/models/u19979974710e/ilac-ve-tablet-tanima
 Depo ve Lojistik Alanı Forklift ve Yaya Güvenliği Tespiti,yolo26s,85.23,61.73,84.42,https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-lojistik-alani-forklift-ve-yaya-guvenligi-tespiti
 Denizcilik ve Donanma Su Üstü Platformları Tespiti,yolo26s,85.07,69.75,80.16,https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-su-ustu-platformlari-tespiti
@@ -159,6 +174,7 @@ Faz-Kontrast Mikroskopi L929 Hücre Tespiti — L929-PhC,yolo26s,82.48,61.82,80.
 Tıbbi Yüz Maskesi Tespiti,yolo26s,82.21,54.7,79.27,https://evren.ssyz.org.tr/models/u19979974710e/tibbi-yuz-maskesi-tespiti
 Hava ve İHA Görüntülerinden Otomobil ve Kamyon Tespiti (2 Sınıf),yolo26s,82.21,49.89,75.55,https://evren.ssyz.org.tr/models/u19979974710e/hava-ve-iha-goruntulerinden-otomobil-ve-kamyon-tespiti-2-sinif
 Çöp ve Katı Atık Sınıflandırma Tespiti,yolo26s,81.81,70.84,79.09,https://evren.ssyz.org.tr/models/u19979974710e/cop-ve-kati-atik-siniflandirma-tespiti
+Yol Güvenliği Hız Kesici Kasis Tespiti,yolo11s,81.58,35.87,79.99,https://evren.ssyz.org.tr/models/u19979974710e/yol-guvenligi-hiz-kesici-kasis-tespiti-2
 Havadan Sığır ve Büyükbaş,yolo26s,81.57,41.12,81.01,https://evren.ssyz.org.tr/models/u19979974710e/havadan-sigir-ve-buyukbas
 Sağlam ve Hasarlı Elma Kalite Ayrıştırma Tespiti (2 Sınıf),yolo26s,81.41,54.01,79.41,https://evren.ssyz.org.tr/models/u19979974710e/saglam-ve-hasarli-elma-kalite-ayristirma-tespiti-2-sinif
 Kentsel Trafik Yaya ve Çoklu Araç Tespiti,yolo26s,81.4,60.5,77.81,https://evren.ssyz.org.tr/models/u19979974710e/kentsel-trafik-yaya-ve-coklu-arac-tespiti
@@ -187,6 +203,7 @@ Sıcak Haddelenmiş Çelik Yüzey Hataları Tespiti — 5 Hata Türü,yolo26s,78
 "Tarımsal Ürün, Sebze ve Meyve Çeşitleri Tespiti",yolo26s,78.37,58.5,30.72,https://evren.ssyz.org.tr/models/u19979974710e/tarimsal-urun-sebze-ve-meyve-cesitleri-tespiti
 "Cilt Lezyonu (Akne, BCC, Melanom, Nevüs) Tespiti",yolo26s,78.03,52.77,74.24,https://evren.ssyz.org.tr/models/u19979974710e/cilt-lezyonu-akne-bcc-melanom-nevus-tespiti-2
 Karayolu Trafik Unsuru Tespiti,yolo26s,77.92,46.22,74.53,https://evren.ssyz.org.tr/models/u19979974710e/karayolu-trafik-unsuru-tespiti
+Mobil Vatandaş Bilimi Çok Sınıflı Atık Tespiti,yolo11s,77.75,73.56,51.98,https://evren.ssyz.org.tr/models/u19979974710e/mobil-vatandas-bilimi-cok-sinifli-atik-tespiti-2
 Cilt Lezyonu Tespiti — D-FINE-M (4 Sınıf),dfine-m,77.57,54.4,72.84,https://evren.ssyz.org.tr/models/u19979974710e/cilt-lezyonu-tespiti-d-fine-m-4-sinif
 "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti",yolo26s,77.01,50.07,73.78,https://evren.ssyz.org.tr/models/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti
 Akvaryum Deniz Canlıları,yolo26s,76.96,46.85,74.37,https://evren.ssyz.org.tr/models/u19979974710e/akvaryum-deniz-canlilari
@@ -196,6 +213,7 @@ Endüstriyel Saha Kask ve KKD Güvenlik Tespiti,yolo26s,76.57,49.53,73.84,https:
 "Kavşak Trafiği Yaya, Bisikletli ve Araç Tespiti",yolo26s,76.45,48.86,73.72,https://evren.ssyz.org.tr/models/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-2
 Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti,yolo26s,75.81,50.59,0.0,https://evren.ssyz.org.tr/models/u19979974710e/nakliye-kamyonu-ve-tarim-urunu-yuk-tespiti
 "Basketbol Sahası Oyuncu, Top, Pota ve Hakem Tespiti",yolo26s,75.48,56.14,73.29,https://evren.ssyz.org.tr/models/u19979974710e/basketbol-sahasi-oyuncu-top-pota-ve-hakem-tespiti
+"Perakende Satış Fişi Tarih, Firma ve Tutar Alanı Tespiti (6 Sınıf)-yolo26m",yolo26m,75.21,32.85,75.63,https://evren.ssyz.org.tr/models/u19979974710e/perakende-satis-fisi-tarih-firma-ve-tutar-alani-tespiti-6-sinif-yolo26m
 Geri Dönüşüm Cam ve PET Şişe Ayrıştırma Modeli (6 Sınıf) v2,yolo26s,74.97,56.29,70.45,https://evren.ssyz.org.tr/models/u19979974710e/geri-donusum-cam-ve-pet-sise-ayristirma-modeli-6-sinif-v2
 "Doğal Afet Sahneleri, Hasar ve Acil Durum Unsurları Tespiti",yolo26s,74.91,36.96,70.19,https://evren.ssyz.org.tr/models/u19979974710e/dogal-afet-sahneleri-hasar-ve-acil-durum-unsurlari-tespiti
 Bağ ve Üzüm Salkımı Hasat Noktası Tespiti,yolo26s,74.4,47.31,70.62,https://evren.ssyz.org.tr/models/u19979974710e/bag-ve-uzum-salkimi-hasat-noktasi-tespiti

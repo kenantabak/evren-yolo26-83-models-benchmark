@@ -96,14 +96,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-robotik-robocupwork-parca-tespiti-2"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (20 Balık) Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 99.27,
-    "mAP50_95": 69.66,
-    "F1": 97.71,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-20-balik-tespiti-2"
-  },
-  {
     "name": "Yol ve Trafik İşareti Yön Tespiti (Dur / Sola Dönüş / Sağa Dönüş) v2",
     "architecture": "yolo26s",
     "mAP50": 99.26,
@@ -160,14 +152,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/baskili-devre-karti-pcb-6-uretim-kusuru-tespiti-modeli"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (20 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 99.09,
-    "mAP50_95": 67.16,
-    "F1": 97.57,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-20-balik-tespiti"
-  },
-  {
     "name": "Baskılı Devre Kartı (PCB) Lehim ve Devre Kusurları Tespiti",
     "architecture": "yolo11s",
     "mAP50": 99.08,
@@ -190,22 +174,6 @@
     "mAP50_95": 86.8,
     "F1": 97.17,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/perakende-ve-manav-taze-meyve-sebze-tespiti-22-sinif"
-  },
-  {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (20 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 98.9,
-    "mAP50_95": 64.71,
-    "F1": 98.1,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-20-balik-tespiti-3"
-  },
-  {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (10 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 98.81,
-    "mAP50_95": 76.56,
-    "F1": 97.99,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-10-balik-tespiti-3"
   },
   {
     "name": "Ev ve Çalışma Odası Masa, Kitaplık, Raf ve Bitki Tespiti",
@@ -272,14 +240,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/havalimani-apron-ve-pist-bolgesi-nesne-tespiti"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (10 Balık) Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 98.46,
-    "mAP50_95": 81.92,
-    "F1": 97.47,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-10-balik-tespiti-2"
-  },
-  {
     "name": "Endüstriyel KKD Tespiti",
     "architecture": "yolo26s",
     "mAP50": 98.44,
@@ -326,14 +286,6 @@
     "mAP50_95": 98.19,
     "F1": 70.06,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/renk-kodlu-is-guvenligi-bareti-tespiti-mavi-ve-beyaz-sinif-v2"
-  },
-  {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (10 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 98.17,
-    "mAP50_95": 76.28,
-    "F1": 97.66,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-10-balik-tespiti"
   },
   {
     "name": "Havalimanı Apron ve Yer Hizmetleri Araçları Tespiti",
@@ -528,14 +480,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/fotokapan-goruntulerinde-geyik-ve-yaban-domuzu-ayirt-etme"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (30 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 96.26,
-    "mAP50_95": 67.81,
-    "F1": 95.03,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-30-balik-tespiti"
-  },
-  {
     "name": "Trafik İşaretleri ve Yol Levhaları Nesne Tespiti",
     "architecture": "yolo26s",
     "mAP50": 96.25,
@@ -550,14 +494,6 @@
     "mAP50_95": 72.12,
     "F1": 93.29,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-fabrikada-forklift-arac-tespiti"
-  },
-  {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (30 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 96.06,
-    "mAP50_95": 68.17,
-    "F1": 95.11,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-30-balik-tespiti-3"
   },
   {
     "name": "Liman Kamyon Şasi Durum Tespiti (Yüklü / Boş / Çalışıyor) v2",
@@ -752,14 +688,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kamusal-alan-yuz-ve-maske-kullanimi-tespiti"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (30 Balık) Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 93.46,
-    "mAP50_95": 60.55,
-    "F1": 0.03,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-30-balik-tespiti-2"
-  },
-  {
     "name": "Şehir İçi Araç ve Yaya Tespiti",
     "architecture": "yolo26s",
     "mAP50": 93.42,
@@ -782,14 +710,6 @@
     "mAP50_95": 82.47,
     "F1": 89.02,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/denizcilik-ve-donanma-gemileri-cok-sinifli-tespiti"
-  },
-  {
-    "name": "Tarımsal Bahçe Görüntülerinde Narenciye Meyvesi Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 93.26,
-    "mAP50_95": 67.83,
-    "F1": 88.45,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/tarimsal-bahce-goruntulerinde-narenciye-meyvesi-tespiti"
   },
   {
     "name": "Yaban Hayatı ve Çöl Faunası",
@@ -864,30 +784,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/baz-istasyonu-kulesi-muayene"
   },
   {
-    "name": "Tarımsal Bahçe Görüntülerinde Narenciye Meyvesi Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 92.32,
-    "mAP50_95": 69.16,
-    "F1": 86.27,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/tarimsal-bahce-goruntulerinde-narenciye-meyvesi-tespiti-2"
-  },
-  {
-    "name": "Kent İçi Yol Kasis ve Hız Kesici Engel Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 92.15,
-    "mAP50_95": 50.18,
-    "F1": 88.88,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kent-ici-yol-kasis-ve-hiz-kesici-engel-tespiti-3"
-  },
-  {
-    "name": "Tarımsal Bahçe Görüntülerinde Narenciye Meyvesi Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 92.15,
-    "mAP50_95": 68.28,
-    "F1": 86.43,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/tarimsal-bahce-goruntulerinde-narenciye-meyvesi-tespiti-3"
-  },
-  {
     "name": "Denizcilik ve Donanma Gemileri Çok Sınıflı Tespiti",
     "architecture": "yolo26s",
     "mAP50": 91.97,
@@ -952,14 +848,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/sehir-ici-trafik-ve-toplu-tasima-arac-tespiti"
   },
   {
-    "name": "Kent İçi Yol Kasis ve Hız Kesici Engel Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 90.82,
-    "mAP50_95": 50.43,
-    "F1": 89.61,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kent-ici-yol-kasis-ve-hiz-kesici-engel-tespiti"
-  },
-  {
     "name": "Otoyol ve Açık Alan Genel Nesne Tespiti",
     "architecture": "yolo26s",
     "mAP50": 90.64,
@@ -990,14 +878,6 @@
     "mAP50_95": 65.54,
     "F1": 82.27,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/endustriyel-kisisel-koruyucu-donanim-kkd-tespiti-2"
-  },
-  {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (50 Balık) Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 90.37,
-    "mAP50_95": 63.74,
-    "F1": 84.72,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-50-balik-tespiti-2"
   },
   {
     "name": "Pamuk Tarımı Zararlı Böcek Türleri Tespiti",
@@ -1120,14 +1000,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/elma-olgunluk-ve-kalite-yuzdesi-tespiti-25-50-75-100"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (50 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 88.54,
-    "mAP50_95": 57.46,
-    "F1": 85.8,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-50-balik-tespiti-3"
-  },
-  {
     "name": "Kentsel Çevre ve Atık Alanı Tespit Veri Seti",
     "architecture": "yolo26s",
     "mAP50": 88.48,
@@ -1200,14 +1072,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/ciftlik-hayvanlari-tespiti"
   },
   {
-    "name": "Su Ürünleri Beyaz Tepsi Yavru Balık (50 Balık) Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 87.33,
-    "mAP50_95": 57.09,
-    "F1": 85.39,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/su-urunleri-beyaz-tepsi-yavru-balik-50-balik-tespiti"
-  },
-  {
     "name": "Termal Çita ve İnsan Tespiti",
     "architecture": "yolo26s",
     "mAP50": 87.32,
@@ -1270,14 +1134,6 @@
     "mAP50_95": 59.7,
     "F1": 84.68,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yuzme-havuzu-yuzucu-ve-gozlemci-guvenlik-tespiti-2-sinif-v2"
-  },
-  {
-    "name": "Yol Güvenliği Hız Kesici Kasis Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 86.27,
-    "mAP50_95": 40.14,
-    "F1": 85.76,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yol-guvenligi-hiz-kesici-kasis-tespiti-3"
   },
   {
     "name": "Dental Radyografi Tespiti",
@@ -1432,14 +1288,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/gunes-paneli-elektroluminesans-hucre-kusuru-tespiti-v2"
   },
   {
-    "name": "Yol Güvenliği Hız Kesici Kasis Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 84.07,
-    "mAP50_95": 40.11,
-    "F1": 80.85,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yol-guvenligi-hiz-kesici-kasis-tespiti"
-  },
-  {
     "name": "Çok Sınıflı Trafik Levhası Tanıma — RF-DETR-Base (49 Sınıf)",
     "architecture": "rfdetr-base",
     "mAP50": 83.69,
@@ -1534,14 +1382,6 @@
     "mAP50_95": 70.84,
     "F1": 79.09,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/cop-ve-kati-atik-siniflandirma-tespiti"
-  },
-  {
-    "name": "Yol Güvenliği Hız Kesici Kasis Tespiti",
-    "architecture": "yolo11s",
-    "mAP50": 81.58,
-    "mAP50_95": 35.87,
-    "F1": 79.99,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yol-guvenligi-hiz-kesici-kasis-tespiti-2"
   },
   {
     "name": "Havadan Sığır ve Büyükbaş",

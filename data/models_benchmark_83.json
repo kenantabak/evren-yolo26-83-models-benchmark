@@ -496,6 +496,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-fabrikada-forklift-arac-tespiti"
   },
   {
+    "name": "yolo26s-d15-s17-55ep",
+    "architecture": "yolo26s",
+    "mAP50": 96.06,
+    "mAP50_95": 52.48,
+    "F1": 79.23,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo26s-d15-s17-55ep"
+  },
+  {
     "name": "Liman Kamyon Şasi Durum Tespiti (Yüklü / Boş / Çalışıyor) v2",
     "architecture": "yolo26s",
     "mAP50": 95.73,

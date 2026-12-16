@@ -1,5 +1,13 @@
 [
   {
+    "name": "Diz Röntgeninde Ön Çapraz Bağ (ACL) Bölgesi Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 99.5,
+    "mAP50_95": 75.06,
+    "F1": 100.0,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/diz-rontgeninde-on-capraz-bag-acl-bolgesi-tespiti"
+  },
+  {
     "name": "Satranç Tahtasında Taş Konum ve Renk Tespiti (12 Sınıf)",
     "architecture": "yolo26s",
     "mAP50": 99.5,
@@ -14,14 +22,6 @@
     "mAP50_95": 0.0,
     "F1": 100.0,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yer-fistigi-kuf-ve-kalite"
-  },
-  {
-    "name": "Diz Röntgeninde Ön Çapraz Bağ (ACL) Bölgesi Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 99.5,
-    "mAP50_95": 75.06,
-    "F1": 100.0,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/diz-rontgeninde-on-capraz-bag-acl-bolgesi-tespiti"
   },
   {
     "name": "Zeytin Meyvesi Olgunluk Aşaması Sınıflandırma Tespiti (3 Sınıf)-yolo26s",
@@ -456,20 +456,20 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/abd-dolari-banknot-ve-para"
   },
   {
-    "name": "Köpekbalığı Dişi Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 96.34,
-    "mAP50_95": 0.0,
-    "F1": 94.19,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kopekbaligi-disi-tespiti"
-  },
-  {
     "name": "Laboratuvar Meyve Sineği Davranış ve Konum Tespiti",
     "architecture": "yolo26s",
     "mAP50": 96.34,
     "mAP50_95": 69.06,
     "F1": 96.8,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/laboratuvar-meyve-sinegi-davranis-ve-konum-tespiti"
+  },
+  {
+    "name": "Köpekbalığı Dişi Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 96.34,
+    "mAP50_95": 0.0,
+    "F1": 94.19,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kopekbaligi-disi-tespiti"
   },
   {
     "name": "Fotokapan Görüntülerinde Geyik ve Yaban Domuzu Ayırt Etme",
@@ -494,14 +494,6 @@
     "mAP50_95": 72.12,
     "F1": 93.29,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/depo-ve-fabrikada-forklift-arac-tespiti"
-  },
-  {
-    "name": "yolo26s-d15-s17-55ep",
-    "architecture": "yolo26s",
-    "mAP50": 96.06,
-    "mAP50_95": 52.48,
-    "F1": 79.23,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo26s-d15-s17-55ep"
   },
   {
     "name": "Liman Kamyon Şasi Durum Tespiti (Yüklü / Boş / Çalışıyor) v2",
@@ -542,14 +534,6 @@
     "mAP50_95": 80.05,
     "F1": 92.58,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/karayolu-trafik-isaretleri-hiz-siniri-ve-sinyalizasyon-tespiti-23-sinif"
-  },
-  {
-    "name": "Şantiye Baret ve Baş Koruma Ekipmanı Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 95.43,
-    "mAP50_95": 64.35,
-    "F1": 92.44,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/santiye-baret-ve-bas-koruma-ekipmani-tespiti"
   },
   {
     "name": "Abdominal Karın MR Görüntülerinde Bölge Tespiti",
@@ -1742,6 +1726,14 @@
     "mAP50_95": 54.22,
     "F1": 71.85,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-4"
+  },
+  {
+    "name": "Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti (4 Sınıf)",
+    "architecture": "yolo11s",
+    "mAP50": 74.3,
+    "mAP50_95": 55.93,
+    "F1": 71.41,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/mikroskobik-bakteri-kolonisi-ve-patojen-turleri-tespiti-4-sinif"
   },
   {
     "name": "Mikroskobik Bakteri Kolonisi ve Patojen Türleri Tespiti (4 Sınıf)",

@@ -616,20 +616,20 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/karayolu-otomobil-motosiklet-kamyon-ve-otobus-tespiti-4-sinif"
   },
   {
-    "name": "Orman Yangını Dumanı Tespiti",
-    "architecture": "yolo26s",
-    "mAP50": 93.96,
-    "mAP50_95": 0.0,
-    "F1": 90.0,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/orman-yangini-dumani-tespiti"
-  },
-  {
     "name": "Yaban Hayatı ve Çöl Faunası Tespiti",
     "architecture": "yolo26s",
     "mAP50": 93.96,
     "mAP50_95": 61.18,
     "F1": 91.0,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yaban-hayati-ve-col-faunasi-tespiti"
+  },
+  {
+    "name": "Orman Yangını Dumanı Tespiti",
+    "architecture": "yolo26s",
+    "mAP50": 93.96,
+    "mAP50_95": 0.0,
+    "F1": 90.0,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/orman-yangini-dumani-tespiti"
   },
   {
     "name": "Geniş Ölçekli Karayolu Ağır Vasıta ve Kamyon Tespiti (4 Sınıf)",

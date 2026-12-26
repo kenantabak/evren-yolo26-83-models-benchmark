@@ -1304,14 +1304,6 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/faz-kontrast-mikroskopi-l929-hucre-tespiti-yolo26m-6-sinif"
   },
   {
-    "name": "yolo26m-2512-m12",
-    "architecture": "yolo26m",
-    "mAP50": 83.3,
-    "mAP50_95": 76.4,
-    "F1": 51.59,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo26m-2512-m12"
-  },
-  {
     "name": "Çok Sınıflı Trafik Levhası Tanıma",
     "architecture": "yolo26s",
     "mAP50": 83.15,

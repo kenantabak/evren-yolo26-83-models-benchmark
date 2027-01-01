@@ -1984,6 +1984,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/genel-amacli-20-sinif-gunluk-nesne-tespiti"
   },
   {
+    "name": "yolo11s-0101-m05",
+    "architecture": "yolo11s",
+    "mAP50": 62.83,
+    "mAP50_95": 56.71,
+    "F1": 39.14,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo11s-0101-m05"
+  },
+  {
     "name": "Hava Görüntüsünden Çoklu Kara Aracı Tespiti",
     "architecture": "yolo26s",
     "mAP50": 56.75,

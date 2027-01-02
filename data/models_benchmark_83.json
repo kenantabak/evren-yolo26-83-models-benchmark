@@ -1664,6 +1664,14 @@
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/kavsak-trafigi-yaya-bisikletli-ve-arac-tespiti-2"
   },
   {
+    "name": "yolo26m-0201-m12",
+    "architecture": "yolo26m",
+    "mAP50": 75.89,
+    "mAP50_95": 69.45,
+    "F1": 53.07,
+    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo26m-0201-m12"
+  },
+  {
     "name": "Nakliye Kamyonu ve Tarım Ürünü Yük Tespiti",
     "architecture": "yolo26s",
     "mAP50": 75.81,
@@ -1982,14 +1990,6 @@
     "mAP50_95": 50.05,
     "F1": 64.43,
     "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/genel-amacli-20-sinif-gunluk-nesne-tespiti"
-  },
-  {
-    "name": "yolo11s-0101-m05",
-    "architecture": "yolo11s",
-    "mAP50": 62.83,
-    "mAP50_95": 56.71,
-    "F1": 39.14,
-    "evren_url": "https://evren.ssyz.org.tr/models/u19979974710e/yolo11s-0101-m05"
   },
   {
     "name": "Hava Görüntüsünden Çoklu Kara Aracı Tespiti",
